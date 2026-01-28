@@ -1,12 +1,12 @@
 # Maintenance
 
-Jan 16, 2026: Next maintenance update planned for late January
+Jan 22, 2026: Monthly maintenance completed
 
 # Status
 
-December monthly update: No issues reported
+January monthly update: No issues reported
 
 
 # Incidents
 
-December monthly update: No incidents reported
+January monthly update: No incidents reported
