@@ -31,13 +31,6 @@ using a GitHub Action that closely aligns with the standard `actions/setup-pytho
 - Improve confidence in cross-platform Python compatibility
 
 
-## Community-Driven Development
-
-This enhancement is based on feedback from projects already using our GitHub Actions runners—especially Python-heavy workloads that require architecture-aware CI pipelines.
-
-We appreciate the community’s continued engagement through GitHub Issues and direct discussions.
-
-
 
 ## Relationship to `actions/setup-python`
 
