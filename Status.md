@@ -1,12 +1,12 @@
 # Maintenance
 
-Jan 22, 2026: Monthly maintenance completed
+February Monthly maintenance completed (P & Z)
 
 # Status
 
-January monthly update: No issues reported
+February Monthly update: No issues reported
 
 
 # Incidents
 
-January monthly update: No incidents reported
+February monthly update: No incidents reported
