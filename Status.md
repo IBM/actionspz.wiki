@@ -2,12 +2,12 @@
 
 February Monthly maintenance completed (P & Z)
 
-March update planned for week of March 23
+March update completed week of March 23
 
 # Status
 
 ## Active issue:
-March 19, 2026: Runners are slow https://github.com/IBM/actionspz/issues/87
+none
 
 
 # Incidents
