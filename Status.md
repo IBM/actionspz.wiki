@@ -1,16 +1,13 @@
-# Maintenance
-
-February Monthly maintenance completed (P & Z)
-
-March update completed week of March 23
 
 # Status
 
 ## Active issue:
-none
+rabbitmq degradation
+
+While migrating to a new datacenter, the queuing system is experiencing higher latency. Actively working on a solution
 
 
-# Incidents
+# Past Incidents
 
 February monthly update: No incidents reported
 
